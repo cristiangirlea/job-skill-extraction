@@ -20,7 +20,7 @@ from pathlib import Path
 
 ALLOWED = [
     "LICENSE", ".gitignore", ".gitattributes",
-    "README.md", "RESULTS.md", "MODEL_CARD.md", "LABELS.md", "AGENTS.md", "CLAUDE.md",
+    "README.md", "CHANGELOG.md", "RESULTS.md", "MODEL_CARD.md", "LABELS.md", "AGENTS.md", "CLAUDE.md",
     "tools/*.py", "tools/prompt-*.txt", "tools/labeller-brief.md",
     "tests/*.py",
     ".github/workflows/*.yml",
