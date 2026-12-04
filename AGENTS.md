@@ -56,3 +56,10 @@ and a graphics card; CI does not run them.
 - Commit messages and pull request text: plain sentences, optionally an area first. No
   conventional-commit prefixes, no emoji, no attribution lines.
 - Publishing weights or a release is done only when a maintainer asks for it.
+- **Changelog and releases.** `CHANGELOG.md` follows Keep a Changelog. A change users get has its
+  line under `## [Unreleased]`, added in one Markdown-only changelog PR after the code PRs merge
+  (one per batch; CI-, test- and internal-docs-only changes skip it). A release, only when a
+  maintainer asks, is a prep PR that moves those lines under `## [adapter-vN] - YYYY-MM-DD`, leaves
+  Unreleased empty, updates the compare links and every place naming the release, and says "Part
+  of #N", never a closing keyword; after it merges with CI green, a maintainer tags `adapter-vN` on
+  that merge commit and the GitHub release notes are that section.
